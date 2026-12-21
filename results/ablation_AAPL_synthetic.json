@@ -1,0 +1,66 @@
+{
+  "target": "AAPL",
+  "seed": 42,
+  "results": [
+    {
+      "feature_set": "price",
+      "model": "ridge",
+      "n_features": 11,
+      "mae": 0.014461,
+      "rmse": 0.019424,
+      "r2": -0.0189,
+      "directional_accuracy": 0.481938,
+      "total_return": -0.39973,
+      "sharpe": -0.53602,
+      "max_drawdown": -0.489536,
+      "turnover_per_day": 0.421182,
+      "sharpe_ci_low": -1.438798,
+      "sharpe_ci_high": 0.361555
+    },
+    {
+      "feature_set": "price",
+      "model": "random_forest",
+      "n_features": 11,
+      "mae": 0.014402,
+      "rmse": 0.019405,
+      "r2": -0.016928,
+      "directional_accuracy": 0.488506,
+      "total_return": -0.195039,
+      "sharpe": -0.244774,
+      "max_drawdown": -0.347871,
+      "turnover_per_day": 0.370279,
+      "sharpe_ci_low": -1.072043,
+      "sharpe_ci_high": 0.566101
+    },
+    {
+      "feature_set": "price+graph",
+      "model": "ridge",
+      "n_features": 15,
+      "mae": 0.014336,
+      "rmse": 0.019304,
+      "r2": -0.034619,
+      "directional_accuracy": 0.484694,
+      "total_return": -0.311272,
+      "sharpe": -0.397342,
+      "max_drawdown": -0.4617,
+      "turnover_per_day": 0.396259,
+      "sharpe_ci_low": -1.296206,
+      "sharpe_ci_high": 0.471929
+    },
+    {
+      "feature_set": "price+graph",
+      "model": "random_forest",
+      "n_features": 15,
+      "mae": 0.01429,
+      "rmse": 0.019266,
+      "r2": -0.030527,
+      "directional_accuracy": 0.491497,
+      "total_return": -0.293087,
+      "sharpe": -0.442236,
+      "max_drawdown": -0.360477,
+      "turnover_per_day": 0.369048,
+      "sharpe_ci_low": -1.287041,
+      "sharpe_ci_high": 0.53526
+    }
+  ]
+}

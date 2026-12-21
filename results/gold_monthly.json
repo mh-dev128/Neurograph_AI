@@ -1,0 +1,64 @@
+{
+  "created_at_utc": "2026-12-21T10:08:51.842790+00:00",
+  "data": "gold monthly close, datasets/gold-prices",
+  "span": "1991-01-31 to 2026-10-31",
+  "cost_bps": 10.0,
+  "results": {
+    "zero_return": {
+      "mae": 0.02935,
+      "rmse": 0.038039,
+      "r2": -0.068369,
+      "directional_accuracy": null,
+      "total_return": 0.0,
+      "sharpe": null,
+      "max_drawdown": 0.0,
+      "turnover_per_day": 0.0,
+      "sharpe_ci_low": NaN,
+      "sharpe_ci_high": NaN
+    },
+    "historical_mean": {
+      "mae": 0.029195,
+      "rmse": 0.037591,
+      "r2": -0.043375,
+      "directional_accuracy": 0.533333,
+      "total_return": 10.469201,
+      "sharpe": 0.792174,
+      "max_drawdown": -0.392777,
+      "turnover_per_day": 0.003333,
+      "sharpe_ci_low": 0.291304,
+      "sharpe_ci_high": 1.369432
+    },
+    "linear_regression": {
+      "mae": 0.029233,
+      "rmse": 0.037797,
+      "r2": -0.054806,
+      "directional_accuracy": 0.563333,
+      "total_return": 10.044607,
+      "sharpe": 0.846401,
+      "max_drawdown": -0.351802,
+      "turnover_per_day": 0.283333,
+      "sharpe_ci_low": 0.347335,
+      "sharpe_ci_high": 1.42844
+    },
+    "ridge": {
+      "mae": 0.029227,
+      "rmse": 0.037785,
+      "r2": -0.05415,
+      "directional_accuracy": 0.56,
+      "total_return": 9.937027,
+      "sharpe": 0.842644,
+      "max_drawdown": -0.358116,
+      "turnover_per_day": 0.29,
+      "sharpe_ci_low": 0.344104,
+      "sharpe_ci_high": 1.428221
+    },
+    "buy_and_hold": {
+      "directional_accuracy": null,
+      "total_return": 16.935849,
+      "sharpe": 0.904262,
+      "mae": null,
+      "sharpe_ci_low": 0.417222,
+      "sharpe_ci_high": 1.446688
+    }
+  }
+}

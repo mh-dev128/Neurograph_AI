@@ -1,0 +1,37 @@
+project:
+  name: NeuroGraph AI
+  version: 0.5.0
+  environment: development
+
+market:
+  default_tickers:
+    - AAPL
+    - MSFT
+    - NVDA
+    - GOOGL
+    - AMZN
+    - SPY
+  start_date: "2015-01-01"
+  end_date: null          # null means "up to today"
+  interval: "1d"
+  provider: yahoo
+
+features:
+  sma_windows: [5, 20]
+  ema_spans: [12, 26]
+  volatility_window: 20
+  trading_days_per_year: 252
+
+reproducibility:
+  random_seed: 42
+
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  results: results
+
+experiment:
+  initial_train_days: 252
+  test_window_days: 21
+  transaction_cost_bps: 5
+  n_lags: 5
